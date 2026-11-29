@@ -179,9 +179,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.calendar",
     "releases": [
       {
-        "version": "1.0.5",
-        "notes": "Ссылки поддержки перенесены на auskraft.ru. Встроенные юридические документы обновлены.",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C%20%E2%80%94%201.0.5%20%28%D0%BA%D0%BE%D0%B4%20105%29.apk"
+        "version": "1.0.7",
+        "notes": "Несколько напоминаний для одного события, быстрые интервалы и выбор дней, часов и минут. Месяцы листаются свайпом. Добавлены шрифты с закреплённым превью, масштаб интерфейса и виброотклик.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C%20%E2%80%94%201.0.7%20%28%D0%BA%D0%BE%D0%B4%20107%29.apk"
       }
     ]
   },
