@@ -129,9 +129,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.shiftplus",
     "releases": [
       {
-        "version": "1.0.8",
-        "notes": "Название и ссылка платёжного сервиса обновляются через CMS. Документы обновляются онлайн и доступны без сети.",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20PRO/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20PRO%20%E2%80%94%201.0.8%20%28%D0%BA%D0%BE%D0%B4%2037%29.apk"
+        "version": "1.0.9",
+        "notes": "Дни отпуска отображаются своим цветом и обозначением в календаре, списке и виджете. Исходные смены и отметки отработки сохраняются.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20PRO/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20PRO%20%E2%80%94%201.0.9%20%28%D0%BA%D0%BE%D0%B4%2038%29.apk"
       }
     ]
   },
