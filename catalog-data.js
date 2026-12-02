@@ -13,6 +13,11 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.blood_pressure_diary",
     "releases": [
       {
+        "version": "14.2.0",
+        "notes": "Для каждого времени приёма можно указать свою дозу препарата. В истории измерений добавлена настройка «Раскрыть список».",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%B4%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B8%20%D0%BF%D1%83%D0%BB%D1%8C%D1%81%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%B4%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B8%20%D0%BF%D1%83%D0%BB%D1%8C%D1%81%D0%B0%20%E2%80%94%2014.2.0%20%28%D0%BA%D0%BE%D0%B4%2034%29.apk"
+      },
+      {
         "version": "14.1.7",
         "notes": "Название и ссылка платёжного сервиса обновляются через CMS. Документы обновляются онлайн и доступны без сети.",
         "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%B4%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B8%20%D0%BF%D1%83%D0%BB%D1%8C%D1%81%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%B4%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B8%20%D0%BF%D1%83%D0%BB%D1%8C%D1%81%D0%B0%20%E2%80%94%2014.1.7%20%28%D0%BA%D0%BE%D0%B4%2033%29.apk"
