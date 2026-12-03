@@ -360,9 +360,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/ru.auskraft.pet_diary",
     "releases": [
       {
-        "version": "1.0.11",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0%20%E2%80%94%201.0.11%20%28%D0%BA%D0%BE%D0%B4%2013%29.apk"
+        "version": "1.0.12",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0%20%E2%80%94%201.0.12%20%28%D0%BA%D0%BE%D0%B4%2014%29.apk"
       }
     ]
   },
@@ -490,9 +490,9 @@ const catalogApps = [
     "badgeText": "Флагман",
     "releases": [
       {
-        "version": "0.1.7",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D0%BB%D0%BA%D0%B8%D0%BD/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D0%BB%D0%BA%D0%B8%D0%BD%20%E2%80%94%200.1.7%20%28%D0%BA%D0%BE%D0%B4%208%29.apk"
+        "version": "0.1.8",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D0%BB%D0%BA%D0%B8%D0%BD/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D0%BB%D0%BA%D0%B8%D0%BD%20%E2%80%94%200.1.8%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
       }
     ]
   },
@@ -506,9 +506,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.pharos",
     "releases": [
       {
-        "version": "1.0.5",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A4%D0%BE%D0%BD%D0%B0%D1%80%D0%B8%D0%BA%20%28Pharos%29/%D0%A4%D0%BE%D0%BD%D0%B0%D1%80%D0%B8%D0%BA%20%28Pharos%29%20%E2%80%94%201.0.5%20%28%D0%BA%D0%BE%D0%B4%206%29.apk"
+        "version": "1.0.6",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A4%D0%BE%D0%BD%D0%B0%D1%80%D0%B8%D0%BA%20%28Pharos%29/%D0%A4%D0%BE%D0%BD%D0%B0%D1%80%D0%B8%D0%BA%20%28Pharos%29%20%E2%80%94%201.0.6%20%28%D0%BA%D0%BE%D0%B4%207%29.apk"
       }
     ]
   },
