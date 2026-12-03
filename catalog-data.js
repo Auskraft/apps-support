@@ -29,9 +29,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.injection_diary",
     "releases": [
       {
-        "version": "10.1.8",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D1%83%D0%BA%D0%BE%D0%BB%D0%BE%D0%B2%20%28GLP-1%29/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D1%83%D0%BA%D0%BE%D0%BB%D0%BE%D0%B2%20%28GLP-1%29%20%E2%80%94%2010.1.8%20%28%D0%BA%D0%BE%D0%B4%2019%29.apk"
+        "version": "10.1.9",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D1%83%D0%BA%D0%BE%D0%BB%D0%BE%D0%B2%20%28GLP-1%29/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D1%83%D0%BA%D0%BE%D0%BB%D0%BE%D0%B2%20%28GLP-1%29%20%E2%80%94%2010.1.9%20%28%D0%BA%D0%BE%D0%B4%2020%29.apk"
       }
     ]
   },
@@ -78,9 +78,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.purepdf",
     "releases": [
       {
-        "version": "1.8.9",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/Pure%20PDF/Pure%20PDF%20%E2%80%94%201.8.9%20%28%D0%BA%D0%BE%D0%B4%20189%29.apk"
+        "version": "1.8.10",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/Pure%20PDF/Pure%20PDF%20%E2%80%94%201.8.10%20%28%D0%BA%D0%BE%D0%B4%20190%29.apk"
       }
     ]
   },
@@ -166,9 +166,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/dev.auskraft.zametka",
     "releases": [
       {
-        "version": "11.1.8",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8%20AUS/%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8%20AUS%20%E2%80%94%2011.1.8%20%28%D0%BA%D0%BE%D0%B4%2030%29.apk"
+        "version": "11.1.9",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8%20AUS/%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8%20AUS%20%E2%80%94%2011.1.9%20%28%D0%BA%D0%BE%D0%B4%2031%29.apk"
       }
     ]
   },
@@ -182,9 +182,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.calendar",
     "releases": [
       {
-        "version": "1.0.8",
-        "notes": "Рамка текущего дня целиком видна у края сетки месяца.",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C%20%E2%80%94%201.0.8%20%28%D0%BA%D0%BE%D0%B4%20108%29.apk"
+        "version": "1.0.9",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C%20%E2%80%94%201.0.9%20%28%D0%BA%D0%BE%D0%B4%20109%29.apk"
       }
     ]
   },
@@ -198,9 +198,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.wird",
     "releases": [
       {
-        "version": "1.1.6",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%92%D0%B8%D1%80%D0%B4/%D0%92%D0%B8%D1%80%D0%B4%20%E2%80%94%201.1.6%20%28%D0%BA%D0%BE%D0%B4%208%29.apk"
+        "version": "1.1.7",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%92%D0%B8%D1%80%D0%B4/%D0%92%D0%B8%D1%80%D0%B4%20%E2%80%94%201.1.7%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
       }
     ]
   },
