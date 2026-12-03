@@ -45,9 +45,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.tabletki",
     "releases": [
       {
-        "version": "8.4.2",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B5%D1%82%D0%BA%D0%B8%20%E2%80%94%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%20%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B5%D1%82%D0%BA%D0%B8%20%E2%80%94%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%20%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%20%E2%80%94%208.4.2%20%28%D0%BA%D0%BE%D0%B4%2020%29.apk"
+        "version": "8.4.3",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B5%D1%82%D0%BA%D0%B8%20%E2%80%94%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%20%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B5%D1%82%D0%BA%D0%B8%20%E2%80%94%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%20%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%20%E2%80%94%208.4.3%20%28%D0%BA%D0%BE%D0%B4%2021%29.apk"
       }
     ]
   },
@@ -230,9 +230,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.zakat",
     "releases": [
       {
-        "version": "0.1.7",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%97%D0%B0%D0%BA%D1%8F%D1%82/%D0%97%D0%B0%D0%BA%D1%8F%D1%82%20%E2%80%94%200.1.7%20%28%D0%BA%D0%BE%D0%B4%208%29.apk"
+        "version": "0.1.8",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%97%D0%B0%D0%BA%D1%8F%D1%82/%D0%97%D0%B0%D0%BA%D1%8F%D1%82%20%E2%80%94%200.1.8%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
       }
     ]
   },
