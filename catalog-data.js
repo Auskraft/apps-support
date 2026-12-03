@@ -246,9 +246,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.kada",
     "releases": [
       {
-        "version": "1.1.6",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%B4%D0%B0%20%28%D0%A2%D1%80%D0%B5%D0%BA%D0%B5%D1%80%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BD%D0%B0%D0%BC%D0%B0%D0%B7%D0%BE%D0%B2%29/%D0%9A%D0%B0%D0%B4%D0%B0%20%28%D0%A2%D1%80%D0%B5%D0%BA%D0%B5%D1%80%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BD%D0%B0%D0%BC%D0%B0%D0%B7%D0%BE%D0%B2%29%20%E2%80%94%201.1.6%20%28%D0%BA%D0%BE%D0%B4%208%29.apk"
+        "version": "1.1.7",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%B4%D0%B0%20%28%D0%A2%D1%80%D0%B5%D0%BA%D0%B5%D1%80%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BD%D0%B0%D0%BC%D0%B0%D0%B7%D0%BE%D0%B2%29/%D0%9A%D0%B0%D0%B4%D0%B0%20%28%D0%A2%D1%80%D0%B5%D0%BA%D0%B5%D1%80%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BD%D0%B0%D0%BC%D0%B0%D0%B7%D0%BE%D0%B2%29%20%E2%80%94%201.1.7%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
       }
     ]
   },
@@ -278,9 +278,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.namaz",
     "releases": [
       {
-        "version": "1.1.5",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1%D0%B0%D0%BB%D1%8F%D1%82%20%28%D0%9D%D0%B0%D0%BC%D0%B0%D0%B7%29/%D0%A1%D0%B0%D0%BB%D1%8F%D1%82%20%28%D0%9D%D0%B0%D0%BC%D0%B0%D0%B7%29%20%E2%80%94%201.1.5%20%28%D0%BA%D0%BE%D0%B4%207%29.apk"
+        "version": "1.1.6",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1%D0%B0%D0%BB%D1%8F%D1%82%20%28%D0%9D%D0%B0%D0%BC%D0%B0%D0%B7%29/%D0%A1%D0%B0%D0%BB%D1%8F%D1%82%20%28%D0%9D%D0%B0%D0%BC%D0%B0%D0%B7%29%20%E2%80%94%201.1.6%20%28%D0%BA%D0%BE%D0%B4%208%29.apk"
       }
     ]
   },
@@ -376,9 +376,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.archivatoraus",
     "releases": [
       {
-        "version": "1.0.6",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%90%D1%80%D1%85%D0%B8%D0%B2%D0%B0%D1%82%D0%BE%D1%80%20AUS/%D0%90%D1%80%D1%85%D0%B8%D0%B2%D0%B0%D1%82%D0%BE%D1%80%20AUS%20%E2%80%94%201.0.6%20%28%D0%BA%D0%BE%D0%B4%207%29.apk"
+        "version": "1.0.7",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%90%D1%80%D1%85%D0%B8%D0%B2%D0%B0%D1%82%D0%BE%D1%80%20AUS/%D0%90%D1%80%D1%85%D0%B8%D0%B2%D0%B0%D1%82%D0%BE%D1%80%20AUS%20%E2%80%94%201.0.7%20%28%D0%BA%D0%BE%D0%B4%208%29.apk"
       }
     ]
   },
