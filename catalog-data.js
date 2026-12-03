@@ -94,9 +94,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.work_shift_calendar",
     "releases": [
       {
-        "version": "31.0.8",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D1%81%D0%BC%D0%B5%D0%BD/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D1%81%D0%BC%D0%B5%D0%BD%20%E2%80%94%2031.0.8%20%28%D0%BA%D0%BE%D0%B4%2021%29.apk"
+        "version": "31.0.9",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D1%81%D0%BC%D0%B5%D0%BD/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D1%81%D0%BC%D0%B5%D0%BD%20%E2%80%94%2031.0.9%20%28%D0%BA%D0%BE%D0%B4%2022%29.apk"
       }
     ]
   },
@@ -148,9 +148,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.rotating_shift_pvz",
     "releases": [
       {
-        "version": "1.0.9",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20%D0%9F%D0%92%D0%97/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20%D0%9F%D0%92%D0%97%20%E2%80%94%201.0.9%20%28%D0%BA%D0%BE%D0%B4%2010%29.apk"
+        "version": "1.0.10",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20%D0%9F%D0%92%D0%97/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20%D0%9F%D0%92%D0%97%20%E2%80%94%201.0.10%20%28%D0%BA%D0%BE%D0%B4%2011%29.apk"
       }
     ]
   },
@@ -310,9 +310,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.sunna",
     "releases": [
       {
-        "version": "1.1.9",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1%D1%83%D0%BD%D0%BD%D1%8B%20%28%D8%B3%D9%8F%D9%86%D9%8E%D9%91%D8%A9%E2%80%8E%20%29/%D0%A1%D1%83%D0%BD%D0%BD%D1%8B%20%28%D8%B3%D9%8F%D9%86%D9%8E%D9%91%D8%A9%E2%80%8E%20%29%20%E2%80%94%201.1.9%20%28%D0%BA%D0%BE%D0%B4%2012%29.apk"
+        "version": "1.1.10",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1%D1%83%D0%BD%D0%BD%D1%8B%20%28%D8%B3%D9%8F%D9%86%D9%8E%D9%91%D8%A9%E2%80%8E%20%29/%D0%A1%D1%83%D0%BD%D0%BD%D1%8B%20%28%D8%B3%D9%8F%D9%86%D9%8E%D9%91%D8%A9%E2%80%8E%20%29%20%E2%80%94%201.1.10%20%28%D0%BA%D0%BE%D0%B4%2013%29.apk"
       }
     ]
   },
@@ -326,9 +326,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.umra",
     "releases": [
       {
-        "version": "1.1.6",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A3%D0%BC%D1%80%D0%B0/%D0%A3%D0%BC%D1%80%D0%B0%20%E2%80%94%201.1.6%20%28%D0%BA%D0%BE%D0%B4%208%29.apk"
+        "version": "1.1.7",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A3%D0%BC%D1%80%D0%B0/%D0%A3%D0%BC%D1%80%D0%B0%20%E2%80%94%201.1.7%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
       }
     ]
   },
@@ -441,9 +441,9 @@ const catalogApps = [
     "highlights": "Из всех моих будильников у этого больше всего настроек оформления. Есть 300 тем. Для экрана звонка можно выбрать отдельную тему или своё фото.",
     "releases": [
       {
-        "version": "2.0.10",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20Chime%20Pro/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20Chime%20Pro%20%E2%80%94%202.0.10%20%28%D0%BA%D0%BE%D0%B4%2031%29.apk"
+        "version": "2.0.11",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20Chime%20Pro/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20Chime%20Pro%20%E2%80%94%202.0.11%20%28%D0%BA%D0%BE%D0%B4%2032%29.apk"
       }
     ]
   },
