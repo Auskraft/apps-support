@@ -111,9 +111,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.rotating_shift",
     "releases": [
       {
-        "version": "31.0.8",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20%E2%80%94%2031.0.8%20%28%D0%BA%D0%BE%D0%B4%2049%29.apk"
+        "version": "31.0.9",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20%E2%80%94%2031.0.9%20%28%D0%BA%D0%BE%D0%B4%2050%29.apk"
       }
     ]
   },
@@ -214,9 +214,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.dua",
     "releases": [
       {
-        "version": "1.1.6",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D1%83%D0%B0/%D0%94%D1%83%D0%B0%20%E2%80%94%201.1.6%20%28%D0%BA%D0%BE%D0%B4%208%29.apk"
+        "version": "1.1.7",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D1%83%D0%B0/%D0%94%D1%83%D0%B0%20%E2%80%94%201.1.7%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
       }
     ]
   },
@@ -539,9 +539,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.natsukashi_tanks",
     "releases": [
       {
-        "version": "1.1.6",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/Natsukashi%20Yoru%20Tanks/Natsukashi%20Yoru%20Tanks%20%E2%80%94%201.1.6%20%28%D0%BA%D0%BE%D0%B4%208%29.apk"
+        "version": "1.1.7",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/Natsukashi%20Yoru%20Tanks/Natsukashi%20Yoru%20Tanks%20%E2%80%94%201.1.7%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
       }
     ]
   },
@@ -557,9 +557,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.chisana_kodomo",
     "releases": [
       {
-        "version": "1.9.15",
-        "notes": "Небольшие доработки по интерфейсу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1hisana%20kodomo/%D0%A1hisana%20kodomo%20%E2%80%94%201.9.15%20%28%D0%BA%D0%BE%D0%B4%2011%29.apk"
+        "version": "1.9.16",
+        "notes": "Мелкие доработки по функционалу",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1hisana%20kodomo/%D0%A1hisana%20kodomo%20%E2%80%94%201.9.16%20%28%D0%BA%D0%BE%D0%B4%2012%29.apk"
       }
     ]
   }
