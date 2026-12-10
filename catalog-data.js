@@ -179,9 +179,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.calendar",
     "releases": [
       {
-        "version": "1.0.9",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C%20%E2%80%94%201.0.9%20%28%D0%BA%D0%BE%D0%B4%20109%29.apk"
+        "version": "1.0.10",
+        "notes": "События и задачи можно повторять каждый день, неделю, месяц или год. Настройте интервал, дату окончания и напоминания. Можно изменить один повтор или всю серию, а выполнение задачи отметить отдельно для каждой даты.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C%20%E2%80%94%201.0.10%20%28%D0%BA%D0%BE%D0%B4%20110%29.apk"
       }
     ]
   },
