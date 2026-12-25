@@ -429,6 +429,7 @@ const catalogApps = [
   },
   {
     "name": "Будильник Chime Pro",
+    "applicationId": "com.auskraft.chimepro",
     "icon": "assets/apps/chime-pro.webp",
     "categories": [
       "tools"
