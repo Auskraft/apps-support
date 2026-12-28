@@ -76,7 +76,7 @@
     const label=stamps.get(app.badgeText) || (app.badgeText ? ['choice',app.badgeText] : null);
     return label ? `<span class="app-stamp stamp-${label[0]}"><svg aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.32"><rect width="100%" height="100%" rx="3.2"/></svg>${esc(label[1])}</span>` : '';
   }
-  const words = new Map(AUS_APPS.map(app=>[app.slug,clean([app.title,caption(app),app.description,app.slug,app.badgeText,stamps.get(app.badgeText)?.[1]].join(' '))]));
+  const words = new Map(AUS_APPS.map(app=>[app.slug,clean([app.title,caption(app),app.description,app.slug,app.badgeText,...(app.tags||[]),stamps.get(app.badgeText)?.[1]].join(' '))]));
   const card = app => `<a class="app-card" href="#app/${app.slug}">
     <img class="app-icon" width="72" height="72" src="${esc(app.icon)}" alt="">
     <div><h3 class="app-name">${esc(app.title)}</h3><p class="app-caption">${esc(caption(app))}</p></div>
@@ -160,10 +160,18 @@
     if (!app.apk) return '';
     const content=notes(app.notes)+app.changelog.map(group=>
       '<h3>'+esc(group.title)+'</h3>'+notes(group.notes)).join('');
-    const older=app.versions.slice(1).map(item=>'<h3>'+esc(item.version)+'</h3>'+notes(item.notes)+
+    const older=(app.history||app.versions.slice(1)).map(item=>'<h3>'+esc(item.version)+'</h3>'+notes(item.notes)+
       '<p><a class="in-text" href="'+esc(item.apk)+'" '+external+'>Скачать APK '+esc(item.version)+'</a></p>').join('');
     return (content ? '<details class="fold"><summary>Что нового в версии '+esc(app.version)+' '+icon('ChevronDown')+'</summary>'+content+'</details>' : '')+
       (older ? '<details class="fold"><summary>Предыдущие версии '+icon('ChevronDown')+'</summary>'+older+'</details>' : '');
+  }
+  function downloadButtons(app) {
+    const links=app.links||[{key:'apk',url:app.apk},{key:'store',url:app.store}];
+    return links.filter(link=>link.url).map(link=>{
+      const label=link.key==='apk' ? icon('Download')+'Скачать APK' :
+        esc(link.key==='store'?'В RuStore':link.label)+' '+icon('ArrowUpRight');
+      return '<a class="button '+(link.key==='apk'?'primary':'line')+'" href="'+esc(link.url)+'" '+external+'>'+label+'</a>';
+    }).join('');
   }
   function renderDetail(app,origin) {
     selected=app;
@@ -190,11 +198,11 @@
             ${app.size ? '<span>'+size+' МБ</span>' : ''}
           </div>` : '<p>APK пока недоступен.</p>'}
           <div class="download-actions">
-            ${app.apk ? `<a class="button primary" href="${esc(app.apk)}" ${external}>${icon('Download')}Скачать APK</a>` : ''}
-            ${app.store ? `<a class="button line" href="${esc(app.store)}" ${external}>В RuStore ${icon('ArrowUpRight')}</a>` : ''}
+            ${downloadButtons(app)}
             <button class="copy" id="copy" type="button" title="${copyLabel}" aria-label="${copyLabel}">${icon('Link')}</button>
           </div>
           <p class="copy-status" role="status"></p>
+          ${app.tags?.length>1 ? '<p class="app-caption">'+app.tags.map(esc).join(' · ')+'</p>' : ''}
           <div class="detail-more">
             ${app.highlights ? `<details class="fold"><summary>От автора ${icon('ChevronDown')}</summary><p>${esc(app.highlights)}</p></details>` : ''}
             ${app.apk ? `<details class="fold"><summary>Как установить APK ${icon('ChevronDown')}</summary>

@@ -35,13 +35,36 @@ const AuskraftCatalog = (() => {
     }
   }
 
+  // Display order is independent of which APK is the current download.
+  function ordered(entries, keys, newFirst=false) {
+    if (!Array.isArray(keys) || !keys.length) return entries;
+    const order = new Map(keys.map((key,i)=>[key,i]));
+    const rank = entry => order.get(entry.key) ?? (newFirst ? -1 : keys.length);
+    return entries.sort((a,b)=>rank(a)-rank(b));
+  }
+  function actions(item, current, store) {
+    const entries = [];
+    if (current) entries.push({key:'apk', url:current.apk});
+    if (store) entries.push({key:'store', url:store});
+    for (const link of Array.isArray(item.extraLinks) ? item.extraLinks : []) {
+      const label=text(link?.label), address=text(link?.url);
+      if (!label || !/^https?:\/\//i.test(address) || /[\x00-\x20\x7f\\]/.test(address)) continue;
+      try {
+        const url=new URL(address);
+        if (url.username || url.password) continue;
+        const key=text(link.cmsOrderId);
+        entries.push({key:key==='apk'||key==='store'?'':key,label,url:url.href});
+      } catch { /* Skip unfinished links in drafts. */ }
+    }
+    return ordered(entries,item.displayLinkOrder);
+  }
   function asLines(value) {
     return (Array.isArray(value) ? value : [value]).map(text).filter(Boolean);
   }
   function release(item) {
     const changelog = (Array.isArray(item.changelog) ? item.changelog : [])
       .map(section => ({title: text(section?.title), notes: asLines(section?.notes)}));
-    return {version: text(item.version), apk: catalogLink(item.apkUrl, 'apk'), notes: asLines(item.notes), changelog};
+    return {key:text(item.cmsOrderId), version: text(item.version), apk: catalogLink(item.apkUrl, 'apk'), notes: asLines(item.notes), changelog};
   }
 
   const ids = new Set();
@@ -56,15 +79,18 @@ const AuskraftCatalog = (() => {
     const approvedIcon = match || cmsIcon.test(icon) || icon === 'logo.png';
     const versions = item.releases.map(release).filter(v => v.apk);
     const current = versions[0];
+    const history = ordered(versions.slice(1),item.displayReleaseOrder,true);
+    const tags = asLines(item.tags);
+    const badgeText = tags[0] || text(item.badgeText);
     const preview = Object.hasOwn(extras, slug) ? extras[slug] : {};
     const screens = (preview.screens || []).map(([file, ...rest]) => [new URL(file, root).href, ...rest]);
     const sameBuild = current && preview.file === decodeURIComponent(current.apk.split('/').pop());
     return {
       id:slug, slug, applicationId:packageName, title:text(item.name),
       categories:item.categories.filter(cat => typeof cat === 'string'),
-      description:text(item.description), highlights:text(item.highlights), badgeText:text(item.badgeText),
+      description:text(item.description), highlights:text(item.highlights), badgeText, tags,
       icon:approvedIcon ? new URL(icon, support).href : new URL('assets/auskraft.png', root).href,
-      storeUrl:store, store, versions, ...current,
+      storeUrl:store, store, versions, history, links:actions(item,current,store), ...current,
       android:sameBuild ? preview.android : '', size:sameBuild ? preview.size : 0,
       screens, previewTheme:preview.previewTheme
     };
