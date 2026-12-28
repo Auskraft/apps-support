@@ -74,7 +74,7 @@
   ]);
   function stamp(app) {
     const label=stamps.get(app.badgeText) || (app.badgeText ? ['choice',app.badgeText] : null);
-    return label ? `<span class="app-stamp stamp-${label[0]}">${esc(label[1])}</span>` : '';
+    return label ? `<span class="app-stamp stamp-${label[0]}"><svg aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.32"><rect width="100%" height="100%" rx="3.2"/></svg>${esc(label[1])}</span>` : '';
   }
   const words = new Map(AUS_APPS.map(app=>[app.slug,clean([app.title,caption(app),app.description,app.slug,app.badgeText,stamps.get(app.badgeText)?.[1]].join(' '))]));
   const card = app => `<a class="app-card" href="#app/${app.slug}">
