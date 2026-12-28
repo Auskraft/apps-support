@@ -430,6 +430,7 @@ const catalogApps = [
   {
     "name": "Будильник Chime Pro",
     "applicationId": "com.auskraft.chimepro",
+    "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.chimepro",
     "icon": "assets/apps/chime-pro.webp",
     "categories": [
       "tools"
