@@ -13,9 +13,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.blood_pressure_diary",
     "releases": [
       {
-        "version": "14.2.1",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%B4%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B8%20%D0%BF%D1%83%D0%BB%D1%8C%D1%81%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%B4%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B8%20%D0%BF%D1%83%D0%BB%D1%8C%D1%81%D0%B0%20%E2%80%94%2014.2.1%20%28%D0%BA%D0%BE%D0%B4%2035%29.apk"
+        "version": "15.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%B4%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B8%20%D0%BF%D1%83%D0%BB%D1%8C%D1%81%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%B4%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B8%20%D0%BF%D1%83%D0%BB%D1%8C%D1%81%D0%B0%20%E2%80%94%2015.0.0%20%28%D0%BA%D0%BE%D0%B4%2036%29.apk"
       }
     ]
   },
@@ -29,9 +29,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.injection_diary",
     "releases": [
       {
-        "version": "10.1.9",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D1%83%D0%BA%D0%BE%D0%BB%D0%BE%D0%B2%20%28GLP-1%29/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D1%83%D0%BA%D0%BE%D0%BB%D0%BE%D0%B2%20%28GLP-1%29%20%E2%80%94%2010.1.9%20%28%D0%BA%D0%BE%D0%B4%2020%29.apk"
+        "version": "11.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D1%83%D0%BA%D0%BE%D0%BB%D0%BE%D0%B2%20%28GLP-1%29/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D1%83%D0%BA%D0%BE%D0%BB%D0%BE%D0%B2%20%28GLP-1%29%20%E2%80%94%2011.0.0%20%28%D0%BA%D0%BE%D0%B4%2021%29.apk"
       }
     ]
   },
@@ -45,9 +45,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.tabletki",
     "releases": [
       {
-        "version": "8.4.9",
-        "notes": "Теперь при запуске открывается «Приём». В разделе «Профиль → Визуальный стиль → При запуске открывать» можно выбрать «Препараты» или последнюю открытую вкладку «Аптечки». Нажатие на напоминание по-прежнему открывает «Приём».",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B5%D1%82%D0%BA%D0%B8%20%E2%80%94%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%20%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B5%D1%82%D0%BA%D0%B8%20%E2%80%94%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%20%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%20%E2%80%94%208.4.9%20%28%D0%BA%D0%BE%D0%B4%2027%29.apk"
+        "version": "9.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B5%D1%82%D0%BA%D0%B8%20%E2%80%94%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%20%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B5%D1%82%D0%BA%D0%B8%20%E2%80%94%20%D0%BF%D1%80%D0%B8%D1%91%D0%BC%20%D0%BB%D0%B5%D0%BA%D0%B0%D1%80%D1%81%D1%82%D0%B2%20%E2%80%94%209.0.0%20%28%D0%BA%D0%BE%D0%B4%2028%29.apk"
       }
     ]
   },
@@ -62,9 +62,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.tablitnica",
     "releases": [
       {
-        "version": "8.4.9",
-        "notes": "Теперь при запуске открывается «Приём». В разделе «Профиль → Визуальный стиль → При запуске открывать» можно выбрать «Препараты» или последнюю открытую вкладку «Аптечки». Нажатие на напоминание по-прежнему открывает «Приём».",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D1%86%D0%B0/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D1%86%D0%B0%20%E2%80%94%208.4.9%20%28%D0%BA%D0%BE%D0%B4%2045%29.apk"
+        "version": "9.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D1%86%D0%B0/%D0%A2%D0%B0%D0%B1%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D1%86%D0%B0%20%E2%80%94%209.0.0%20%28%D0%BA%D0%BE%D0%B4%2046%29.apk"
       }
     ]
   },
@@ -78,9 +78,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.purepdf",
     "releases": [
       {
-        "version": "1.8.10",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/Pure%20PDF/Pure%20PDF%20%E2%80%94%201.8.10%20%28%D0%BA%D0%BE%D0%B4%20190%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/Pure%20PDF/Pure%20PDF%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%20191%29.apk"
       }
     ]
   },
@@ -94,9 +94,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.work_shift_calendar",
     "releases": [
       {
-        "version": "31.0.9",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D1%81%D0%BC%D0%B5%D0%BD/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D1%81%D0%BC%D0%B5%D0%BD%20%E2%80%94%2031.0.9%20%28%D0%BA%D0%BE%D0%B4%2022%29.apk"
+        "version": "32.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D1%81%D0%BC%D0%B5%D0%BD/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%20%D1%81%D0%BC%D0%B5%D0%BD%20%E2%80%94%2032.0.0%20%28%D0%BA%D0%BE%D0%B4%2023%29.apk"
       }
     ]
   },
@@ -111,9 +111,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.rotating_shift",
     "releases": [
       {
-        "version": "31.0.9",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20%E2%80%94%2031.0.9%20%28%D0%BA%D0%BE%D0%B4%2050%29.apk"
+        "version": "32.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20%E2%80%94%2032.0.0%20%28%D0%BA%D0%BE%D0%B4%2051%29.apk"
       }
     ]
   },
@@ -129,9 +129,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.shiftplus",
     "releases": [
       {
-        "version": "1.0.15",
-        "notes": "В режиме «Год» под календарём теперь видны смены и часы по плану и факту, выходные, праздники, отпуск, больничный и дни с заметками. В будущих годах показаны смены по графику, выходные, праздники и запланированный отпуск. Нужные строки можно выбрать через шестерёнку.",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20PRO/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20PRO%20%E2%80%94%201.0.15%20%28%D0%BA%D0%BE%D0%B4%2045%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20PRO/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20PRO%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2046%29.apk"
       }
     ]
   },
@@ -145,9 +145,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.rotating_shift_pvz",
     "releases": [
       {
-        "version": "1.0.10",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20%D0%9F%D0%92%D0%97/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20%D0%9F%D0%92%D0%97%20%E2%80%94%201.0.10%20%28%D0%BA%D0%BE%D0%B4%2011%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20%D0%9F%D0%92%D0%97/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA%20%D1%81%D0%BC%D0%B5%D0%BD%20%D0%9F%D0%92%D0%97%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2012%29.apk"
       }
     ]
   },
@@ -163,9 +163,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/dev.auskraft.zametka",
     "releases": [
       {
-        "version": "11.1.9",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8%20AUS/%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8%20AUS%20%E2%80%94%2011.1.9%20%28%D0%BA%D0%BE%D0%B4%2031%29.apk"
+        "version": "12.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8%20AUS/%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8%20AUS%20%E2%80%94%2012.0.0%20%28%D0%BA%D0%BE%D0%B4%2032%29.apk"
       }
     ]
   },
@@ -179,9 +179,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.calendar",
     "releases": [
       {
-        "version": "1.0.11",
-        "notes": "У событий и задач появился экран повтора с календарём ближайших дат. Выбирайте дни недели, число месяца или, например, последнюю пятницу. Серию можно завершить по дате или после нужного количества повторов. В карточке события виден график. Улучшена вёрстка на узких экранах. Масштаб интерфейса по умолчанию — 0,9×.",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C%20%E2%80%94%201.0.11%20%28%D0%BA%D0%BE%D0%B4%20111%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C/%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%20112%29.apk"
       }
     ]
   },
@@ -195,9 +195,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.wird",
     "releases": [
       {
-        "version": "1.1.7",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%92%D0%B8%D1%80%D0%B4/%D0%92%D0%B8%D1%80%D0%B4%20%E2%80%94%201.1.7%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%92%D0%B8%D1%80%D0%B4/%D0%92%D0%B8%D1%80%D0%B4%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2010%29.apk"
       }
     ]
   },
@@ -211,9 +211,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.dua",
     "releases": [
       {
-        "version": "1.1.7",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D1%83%D0%B0/%D0%94%D1%83%D0%B0%20%E2%80%94%201.1.7%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D1%83%D0%B0/%D0%94%D1%83%D0%B0%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2010%29.apk"
       }
     ]
   },
@@ -227,9 +227,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.zakat",
     "releases": [
       {
-        "version": "0.1.8",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%97%D0%B0%D0%BA%D1%8F%D1%82/%D0%97%D0%B0%D0%BA%D1%8F%D1%82%20%E2%80%94%200.1.8%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
+        "version": "1.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%97%D0%B0%D0%BA%D1%8F%D1%82/%D0%97%D0%B0%D0%BA%D1%8F%D1%82%20%E2%80%94%201.0.0%20%28%D0%BA%D0%BE%D0%B4%2010%29.apk"
       }
     ]
   },
@@ -243,9 +243,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.kada",
     "releases": [
       {
-        "version": "1.1.7",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%B4%D0%B0%20%28%D0%A2%D1%80%D0%B5%D0%BA%D0%B5%D1%80%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BD%D0%B0%D0%BC%D0%B0%D0%B7%D0%BE%D0%B2%29/%D0%9A%D0%B0%D0%B4%D0%B0%20%28%D0%A2%D1%80%D0%B5%D0%BA%D0%B5%D1%80%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BD%D0%B0%D0%BC%D0%B0%D0%B7%D0%BE%D0%B2%29%20%E2%80%94%201.1.7%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%B4%D0%B0%20%28%D0%A2%D1%80%D0%B5%D0%BA%D0%B5%D1%80%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BD%D0%B0%D0%BC%D0%B0%D0%B7%D0%BE%D0%B2%29/%D0%9A%D0%B0%D0%B4%D0%B0%20%28%D0%A2%D1%80%D0%B5%D0%BA%D0%B5%D1%80%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%89%D0%B5%D0%BD%D0%BD%D1%8B%D1%85%20%D0%BD%D0%B0%D0%BC%D0%B0%D0%B7%D0%BE%D0%B2%29%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2010%29.apk"
       }
     ]
   },
@@ -259,9 +259,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.muhasaba",
     "releases": [
       {
-        "version": "1.1.7",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9C%D1%83%D1%85%D0%B0%D1%81%D0%B0%D0%B1%D0%B0/%D0%9C%D1%83%D1%85%D0%B0%D1%81%D0%B0%D0%B1%D0%B0%20%E2%80%94%201.1.7%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9C%D1%83%D1%85%D0%B0%D1%81%D0%B0%D0%B1%D0%B0/%D0%9C%D1%83%D1%85%D0%B0%D1%81%D0%B0%D0%B1%D0%B0%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2010%29.apk"
       }
     ]
   },
@@ -275,9 +275,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.namaz",
     "releases": [
       {
-        "version": "1.1.6",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1%D0%B0%D0%BB%D1%8F%D1%82%20%28%D0%9D%D0%B0%D0%BC%D0%B0%D0%B7%29/%D0%A1%D0%B0%D0%BB%D1%8F%D1%82%20%28%D0%9D%D0%B0%D0%BC%D0%B0%D0%B7%29%20%E2%80%94%201.1.6%20%28%D0%BA%D0%BE%D0%B4%208%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1%D0%B0%D0%BB%D1%8F%D1%82%20%28%D0%9D%D0%B0%D0%BC%D0%B0%D0%B7%29/%D0%A1%D0%B0%D0%BB%D1%8F%D1%82%20%28%D0%9D%D0%B0%D0%BC%D0%B0%D0%B7%29%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
       }
     ]
   },
@@ -291,9 +291,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.saum",
     "releases": [
       {
-        "version": "1.1.7",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1%D0%B0%D1%83%D0%BC/%D0%A1%D0%B0%D1%83%D0%BC%20%E2%80%94%201.1.7%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1%D0%B0%D1%83%D0%BC/%D0%A1%D0%B0%D1%83%D0%BC%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2010%29.apk"
       }
     ]
   },
@@ -307,9 +307,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.sunna",
     "releases": [
       {
-        "version": "1.1.10",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1%D1%83%D0%BD%D0%BD%D1%8B%20%28%D8%B3%D9%8F%D9%86%D9%8E%D9%91%D8%A9%E2%80%8E%20%29/%D0%A1%D1%83%D0%BD%D0%BD%D1%8B%20%28%D8%B3%D9%8F%D9%86%D9%8E%D9%91%D8%A9%E2%80%8E%20%29%20%E2%80%94%201.1.10%20%28%D0%BA%D0%BE%D0%B4%2013%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1%D1%83%D0%BD%D0%BD%D1%8B%20%28%D8%B3%D9%8F%D9%86%D9%8E%D9%91%D8%A9%E2%80%8E%20%29/%D0%A1%D1%83%D0%BD%D0%BD%D1%8B%20%28%D8%B3%D9%8F%D9%86%D9%8E%D9%91%D8%A9%E2%80%8E%20%29%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2014%29.apk"
       }
     ]
   },
@@ -323,9 +323,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.umra",
     "releases": [
       {
-        "version": "1.1.7",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A3%D0%BC%D1%80%D0%B0/%D0%A3%D0%BC%D1%80%D0%B0%20%E2%80%94%201.1.7%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A3%D0%BC%D1%80%D0%B0/%D0%A3%D0%BC%D1%80%D0%B0%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2010%29.apk"
       }
     ]
   },
@@ -339,9 +339,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.hifz",
     "releases": [
       {
-        "version": "1.1.7",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A5%D0%B8%D1%84%D0%B7/%D0%A5%D0%B8%D1%84%D0%B7%20%E2%80%94%201.1.7%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A5%D0%B8%D1%84%D0%B7/%D0%A5%D0%B8%D1%84%D0%B7%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2010%29.apk"
       }
     ]
   },
@@ -357,9 +357,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/ru.auskraft.pet_diary",
     "releases": [
       {
-        "version": "1.0.12",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0%20%E2%80%94%201.0.12%20%28%D0%BA%D0%BE%D0%B4%2014%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA%20%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D1%86%D0%B0%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2015%29.apk"
       }
     ]
   },
@@ -373,9 +373,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.archivatoraus",
     "releases": [
       {
-        "version": "1.0.7",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%90%D1%80%D1%85%D0%B8%D0%B2%D0%B0%D1%82%D0%BE%D1%80%20AUS/%D0%90%D1%80%D1%85%D0%B8%D0%B2%D0%B0%D1%82%D0%BE%D1%80%20AUS%20%E2%80%94%201.0.7%20%28%D0%BA%D0%BE%D0%B4%208%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%90%D1%80%D1%85%D0%B8%D0%B2%D0%B0%D1%82%D0%BE%D1%80%20AUS/%D0%90%D1%80%D1%85%D0%B8%D0%B2%D0%B0%D1%82%D0%BE%D1%80%20AUS%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
       }
     ]
   },
@@ -389,9 +389,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.chimenoir",
     "releases": [
       {
-        "version": "8.1.11",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%28Chime%20Noir%29/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%28Chime%20Noir%29%20%E2%80%94%208.1.11%20%28%D0%BA%D0%BE%D0%B4%2017%29.apk"
+        "version": "9.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%28Chime%20Noir%29/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%28Chime%20Noir%29%20%E2%80%94%209.0.0%20%28%D0%BA%D0%BE%D0%B4%2018%29.apk"
       }
     ]
   },
@@ -405,9 +405,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.chime",
     "releases": [
       {
-        "version": "8.1.9",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%28Chime%29/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%28Chime%29%20%E2%80%94%208.1.9%20%28%D0%BA%D0%BE%D0%B4%2023%29.apk"
+        "version": "9.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%28Chime%29/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%28Chime%29%20%E2%80%94%209.0.0%20%28%D0%BA%D0%BE%D0%B4%2024%29.apk"
       }
     ]
   },
@@ -421,9 +421,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.morne",
     "releases": [
       {
-        "version": "2.8.7",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%28Morn%C3%A9%29/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%28Morn%C3%A9%29%20%E2%80%94%202.8.7%20%28%D0%BA%D0%BE%D0%B4%20287%29.apk"
+        "version": "3.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%28Morn%C3%A9%29/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20%28Morn%C3%A9%29%20%E2%80%94%203.0.0%20%28%D0%BA%D0%BE%D0%B4%20288%29.apk"
       }
     ]
   },
@@ -439,14 +439,9 @@ const catalogApps = [
     "highlights": "Из всех моих будильников у этого больше всего настроек оформления. Есть 300 тем. Для экрана звонка можно выбрать отдельную тему или своё фото.",
     "releases": [
       {
-        "version": "2.0.13",
-        "notes": "В общих настройках таймера можно выбрать количество сигналов. После последнего сигнала звук, вибрация и фонарик отключатся. В шторке останется тихое уведомление с кнопкой «Повторить».",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20Chime%20Pro/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20Chime%20Pro%20%E2%80%94%202.0.13%20%28%D0%BA%D0%BE%D0%B4%2034%29.apk"
-      },
-      {
-        "version": "2.0.12",
-        "notes": "отключение информатора",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20Chime%20Pro/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20Chime%20Pro%20%E2%80%94%202.0.12%20%28%D0%BA%D0%BE%D0%B4%2033%29.apk"
+        "version": "3.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20Chime%20Pro/%D0%91%D1%83%D0%B4%D0%B8%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%20Chime%20Pro%20%E2%80%94%203.0.0%20%28%D0%BA%D0%BE%D0%B4%2035%29.apk"
       }
     ]
   },
@@ -460,9 +455,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.calculatoraus",
     "releases": [
       {
-        "version": "1.0.8",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20AUS/%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20AUS%20%E2%80%94%201.0.8%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20AUS/%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20AUS%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2010%29.apk"
       }
     ]
   },
@@ -476,14 +471,15 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.covert",
     "releases": [
       {
-        "version": "2.1.6",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B5%D1%80%20%D0%B2%D0%B0%D0%BB%D1%8E%D1%82/%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B5%D1%80%20%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%20%E2%80%94%202.1.6%20%28%D0%BA%D0%BE%D0%B4%20216%29.apk"
+        "version": "3.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B5%D1%80%20%D0%B2%D0%B0%D0%BB%D1%8E%D1%82/%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B5%D1%80%20%D0%B2%D0%B0%D0%BB%D1%8E%D1%82%20%E2%80%94%203.0.0%20%28%D0%BA%D0%BE%D0%B4%20217%29.apk"
       }
     ]
   },
   {
     "name": "Открывалкин",
+    "applicationId": "com.auskraft.otkrivalkin",
     "highlights": "Распознаёт больше 1 000 файловых расширений. Среди них форматы текстов, таблиц, изображений, 3D-моделей и снимков МРТ и КТ.",
     "icon": "assets/apps/otkrivalkin.webp",
     "categories": [
@@ -493,9 +489,9 @@ const catalogApps = [
     "badgeText": "Флагман",
     "releases": [
       {
-        "version": "0.1.8",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D0%BB%D0%BA%D0%B8%D0%BD/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D0%BB%D0%BA%D0%B8%D0%BD%20%E2%80%94%200.1.8%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
+        "version": "1.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D0%BB%D0%BA%D0%B8%D0%BD/%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D0%B2%D0%B0%D0%BB%D0%BA%D0%B8%D0%BD%20%E2%80%94%201.0.0%20%28%D0%BA%D0%BE%D0%B4%2010%29.apk"
       }
     ]
   },
@@ -509,9 +505,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.pharos",
     "releases": [
       {
-        "version": "1.0.6",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A4%D0%BE%D0%BD%D0%B0%D1%80%D0%B8%D0%BA%20%28Pharos%29/%D0%A4%D0%BE%D0%BD%D0%B0%D1%80%D0%B8%D0%BA%20%28Pharos%29%20%E2%80%94%201.0.6%20%28%D0%BA%D0%BE%D0%B4%207%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A4%D0%BE%D0%BD%D0%B0%D1%80%D0%B8%D0%BA%20%28Pharos%29/%D0%A4%D0%BE%D0%BD%D0%B0%D1%80%D0%B8%D0%BA%20%28Pharos%29%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%208%29.apk"
       }
     ]
   },
@@ -526,9 +522,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.natsukashi_yoru",
     "releases": [
       {
-        "version": "1.8.9",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/Natsukashi%20Yoru/Natsukashi%20Yoru%20%E2%80%94%201.8.9%20%28%D0%BA%D0%BE%D0%B4%2011%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/Natsukashi%20Yoru/Natsukashi%20Yoru%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2012%29.apk"
       }
     ]
   },
@@ -542,9 +538,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.natsukashi_tanks",
     "releases": [
       {
-        "version": "1.1.7",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/Natsukashi%20Yoru%20Tanks/Natsukashi%20Yoru%20Tanks%20%E2%80%94%201.1.7%20%28%D0%BA%D0%BE%D0%B4%209%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/Natsukashi%20Yoru%20Tanks/Natsukashi%20Yoru%20Tanks%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2010%29.apk"
       }
     ]
   },
@@ -560,9 +556,9 @@ const catalogApps = [
     "storeUrl": "https://www.rustore.ru/catalog/app/com.auskraft.chisana_kodomo",
     "releases": [
       {
-        "version": "1.9.16",
-        "notes": "Мелкие доработки по функционалу",
-        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1hisana%20kodomo/%D0%A1hisana%20kodomo%20%E2%80%94%201.9.16%20%28%D0%BA%D0%BE%D0%B4%2012%29.apk"
+        "version": "2.0.0",
+        "notes": "Исправили ошибки и улучшили стабильность работы приложения.",
+        "apkUrl": "https://auskraft.ru/support-apps/APK%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0/%D0%A1hisana%20kodomo/%D0%A1hisana%20kodomo%20%E2%80%94%202.0.0%20%28%D0%BA%D0%BE%D0%B4%2013%29.apk"
       }
     ]
   }
