@@ -152,13 +152,6 @@ button svg,a svg,summary svg {flex:none; pointer-events:none}
 .line {background:#fff7df61;border-color:#315750b0;color:var(--ink)}
 .line:hover {background:#fff8e7de;border-color:var(--ink)}
 .button:active {transform:translateY(1px)}
-#motion-switch {
-  position:absolute; inset:auto 1rem .95rem auto; display:grid; place-items:center;
-  width:2.75rem; height:2.75rem; color:white; background:#0a3537ad; border:1px solid #fff8e680; border-radius:50%;
-}
-#motion-switch:hover {background:var(--ink)}
-#motion-switch svg {width:1rem;height:1rem;fill:currentColor}
-#motion-switch:focus-visible {outline-color:white}
 .selection {margin-top:clamp(1.85rem,2.65vw,2.75rem)}
 .section-heading,.results-heading {display:flex; align-items:center; gap:1rem; justify-content:space-between; flex-wrap:wrap}
 .goals>h2 {margin-bottom:clamp(1rem,1.6vw,1.5rem)}

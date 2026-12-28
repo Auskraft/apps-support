@@ -172,7 +172,6 @@ body:has(#gallery[open]) {overflow:hidden}
   .hero-buttons {display:grid; width:auto;grid-template-columns:1fr 1fr; margin-top:1rem;gap:.55rem;max-width:30rem}
   .hero-buttons .button {gap:.5rem; padding:.7rem .8rem;min-height:3rem; border-radius:.58rem}
   .hero-buttons .line {background:#fff8e770}
-  #motion-switch {inset:auto .78rem .78rem auto; width:2.55rem; height:2.55rem}
   .selection {margin-top:1.55rem}
   .section-heading {gap:.5rem}
   .section-heading h2 {font-size:clamp(1.6rem,5.3vw,2rem)}
@@ -298,20 +297,20 @@ body:has(#gallery[open]) {overflow:hidden}
   80% {transform:scale(1.12)}
 }
 @media (prefers-reduced-motion:no-preference) {
-  html:not(.motion-paused) :is(#catalog,#detail):not([hidden]),
-  html:not(.motion-paused) .fold[open]>:not(summary) {animation:card-open .22s var(--ease)}
-  html:not(.motion-paused) #gallery[open] {animation:print-open .21s var(--ease)}
+  html :is(#catalog,#detail):not([hidden]),
+  html .fold[open]>:not(summary) {animation:card-open .22s var(--ease)}
+  html #gallery[open] {animation:print-open .21s var(--ease)}
   .goal-grid figure {transition:transform .35s var(--ease),filter .35s var(--ease)}
   .button svg,.nav-item::after {transition:transform .21s var(--ease),fill .2s ease-out}
-  html:not(.motion-paused) .button:active {transform:scale(.96);transition:transform .15s ease-out}
-  html:not(.motion-paused) .hero-buttons .primary:is(:hover,:focus-visible) svg {transform:translateY(.19rem)}
-  html:not(.motion-paused) :is(.hero-buttons .line,.donation .button):is(:hover,:focus-visible) svg:first-child {
+  html .button:active {transform:scale(.96);transition:transform .15s ease-out}
+  html .hero-buttons .primary:is(:hover,:focus-visible) svg {transform:translateY(.19rem)}
+  html :is(.hero-buttons .line,.donation .button):is(:hover,:focus-visible) svg:first-child {
     animation:wave-hello .55s ease-in-out;
     fill:currentColor;
   }
 }
 @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
-  html:not(.motion-paused) .goal-grid figure:hover {
+  html .goal-grid figure:hover {
     transform:perspective(55rem) translateY(-.32rem) rotateX(var(--pitch,0deg)) rotateY(var(--yaw,0deg));
     filter:drop-shadow(0 8px 7px #6b411a28);
   }
@@ -320,13 +319,11 @@ body:has(#gallery[open]) {overflow:hidden}
     background:radial-gradient(ellipse at var(--shine,50%) 12%,#fff3d549,transparent 68%);
     opacity:0;transition:opacity .25s;
   }
-  html:not(.motion-paused) .goal-grid figure:hover::after {opacity:1}
+  html .goal-grid figure:hover::after {opacity:1}
 }
-.motion-paused *,.motion-paused *::before,.motion-paused *::after {transition:none!important;animation:none!important}
-.motion-paused :is(.app-card,.button):is(:hover,:active),.motion-paused .text-link:hover svg,.motion-paused .app-card:hover .card-arrow {transform:none}
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after {transition:none!important;animation:none!important;scroll-behavior:auto!important}
-  .hero-motion,#motion-switch {display:none!important}
+  .hero-motion {display:none!important}
   .app-card:hover,.text-link:hover svg,.app-card:hover .card-arrow,.button:active {transform:none}
 }
 @media (forced-colors:active) {

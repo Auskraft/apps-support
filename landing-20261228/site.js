@@ -268,7 +268,7 @@
     ['catalog-results','catalog'],['catalog-apps','catalog'],['catalog-apps-heading','catalog'],['catalog-detail','catalog']]);
   if('scrollRestoration' in history) history.scrollRestoration='manual';
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-  const mayMove=()=>!reduced.matches && !document.documentElement.classList.contains('motion-paused');
+  const mayMove=()=>!reduced.matches;
   function route({restore=false,animate=false,initial=false}={}) {
     if(gallery.open) gallery.close();
     setMenu(false);

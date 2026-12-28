@@ -12,8 +12,6 @@
   artwork.after(canvas);
 
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const toggle = document.querySelector('#motion-switch');
-  let paused = false;
   const scenes = [
     {sprite: 'gull-1.png', x: 1168, y: 150, size: 81, phase: 0.04},
     {sprite: 'gull-2.png', x: 1242, y: 220, size: 56, phase: 0.18},
@@ -32,12 +30,11 @@
   let elapsed = 0;
   const opening = artwork.closest('.opening');
   const ctas = opening.querySelector('.hero-buttons');
-  const root = document.documentElement;
   let beamAim = null;
   let beamShift = 0;
   let beamEnergy = 0;
   const clamp = (x,min,max) => Math.max(min, Math.min(max, x));
-  const motionAllowed = () => !paused && !reduceMotion.matches;
+  const motionAllowed = () => !reduceMotion.matches;
 
   function skyPatch([x, y, width, height]) {
     const patch = document.createElement('canvas');
@@ -82,7 +79,6 @@
       scale: scale * dpr, x: x * dpr, y: y * dpr,
       left: -x / scale, top: (ctas.getBoundingClientRect().bottom - bounds.top - y) / scale
     };
-    if (paused && sprites) draw(0);
   }
 
   function waves(t) {
@@ -285,12 +281,11 @@
   }
 
   function updatePlayback() {
-    toggle.hidden = reduceMotion.matches || !sprites || !view;
-    if (paused || !visible || document.hidden || reduceMotion.matches || !sprites || !view) {
+    if (!visible || document.hidden || reduceMotion.matches || !sprites || !view) {
       cancelAnimationFrame(frame);
       frame = 0;
       lastPaint = 0;
-      canvas.hidden = !paused || reduceMotion.matches || !sprites;
+      canvas.hidden = true;
       return;
     }
     canvas.hidden = false;
@@ -380,15 +375,6 @@
     });
   }
 
-  toggle.addEventListener('click', () => {
-    paused = !paused;
-    root.classList.toggle('motion-paused',paused);
-    if (paused) stopEffects();
-    toggle.title = paused ? 'Включить анимацию' : 'Остановить анимацию';
-    toggle.setAttribute('aria-label', toggle.title);
-    toggle.querySelector('svg').innerHTML = AUS_ICONS[paused ? 'Play' : 'Pause'];
-    updatePlayback();
-  });
   new ResizeObserver(() => { measure(); updatePlayback(); }).observe(artwork);
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting;
