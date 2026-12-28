@@ -178,21 +178,17 @@ button svg,a svg,summary svg {flex:none; pointer-events:none}
 .app-caption {margin-top:.24rem; line-height:1.32; font-size:clamp(.875rem,1.055vw,.95rem); color:var(--muted); text-wrap:pretty}
 .card-arrow {color:#785f47; width:1rem}
 .app-stamp {
-  position:absolute; top:0; right:1.12rem; transform:translateY(-48%) rotate(var(--angle,-2deg));
+  position:absolute; top:-.625rem; right:1.125rem;
   display:inline-flex; align-items:center; justify-content:center;
-  padding:.18rem .5rem .2rem; border-radius:.26rem; white-space:nowrap;
-  background:linear-gradient(#fff7e5d4,#fff7e5d4),var(--paper),#fff9eb;
-  font:695 clamp(.665rem,.79vw,.72rem)/1.1 var(--sans);
+  min-height:1.125rem; padding:0 .48rem; white-space:nowrap;
+  border:1px solid currentColor; border-radius:.25rem;
+  background:#fff8e8; font:695 clamp(.665rem,.79vw,.72rem)/1.1 var(--sans);
   text-transform:uppercase; letter-spacing:.055em;
 }
-.app-stamp::before {
-  content:""; position:absolute; inset:0; border:1.25px solid currentColor; border-radius:inherit; opacity:.82;
-  mask:radial-gradient(ellipse 1px .9px at 26% 40%,transparent 30%,#000 92%) 0 0/11px 7px;
-}
 .stamp-flagship {color:#9e3a20}
-.stamp-choice {color:#18564c;--angle:1.55deg}
-.stamp-cute {color:#933e59;--angle:-1.5deg}
-.stamp-retro {color:#744415;--angle:1.6deg}
+.stamp-choice {color:#18564c}
+.stamp-cute {color:#933e59}
+.stamp-retro {color:#744415}
 .app-card:hover {transform:translateY(-2px); border-color:#bb936b; background:#fffcf4; box-shadow:0 5px 13px #83603414}
 .app-card:hover .card-arrow {transform:translateX(2px);color:var(--burnt)}
 .app-card:active {transform:none}
