@@ -55,15 +55,19 @@
     muslim:['Мусульманские','MoonStar'], pets:['Для животных','PawPrint'], tools:['Инструменты','Wrench'], games:['Игры','Gamepad2']
   };
   if (prefs.title && prefs.title !== 'Все приложения') categories.all[0]=prefs.title;
+  for (const app of AUS_APPS) for (const {id,title,icon} of app.categoryInfo || []) {
+    categories[id]=[title,categories[id]?.[1] || 'Grid2x2',icon];
+  }
   const filterIcon = (id,symbol) => {
     const icons = globalThis.AuskraftCategoryIcons;
-    if (id!=='all' || !icons || !Object.hasOwn(icons,prefs.icon) || prefs.icon==='grid') return icon(symbol);
-    return icon(symbol).replace(AUS_ICONS[symbol],icons[prefs.icon][1]);
+    const key = id==='all' ? prefs.icon : categories[id][2];
+    if (!icons || !Object.hasOwn(icons,key) || key==='grid') return icon(symbol);
+    return icon(symbol).replace(AUS_ICONS[symbol],icons[key][1]);
   };
   const caption = app => Object.hasOwn(captions,app.slug) ? captions[app.slug] : app.description;
   const clean = text => text.normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase('ru')
     .replace(/ё/g,'е').replace(/[сc]hisana/g,'chisana').replace(/\bpro\b|про(?=\s|$)/gu,'pro')
-    .replace(/пдф/g,'pdf').replace(/[^а-яa-z0-9]+/gu,' ').trim();
+    .replace(/пдф/g,'pdf').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
   // В данных остаётся подпись из CMS. На карточках используем короткую форму.
   const stamps = new Map([
     ['Флагман', ['flagship','Флагман']],
@@ -182,7 +186,8 @@
     const photos=app.screens.map(([src,w,h],i)=>`<button class="screen" type="button" data-photo="${i}" aria-label="Увеличить снимок. ${esc(captionsScreen[i])}">
       <img src="${esc(src)}" alt="${esc(captionsScreen[i])}" width="${w}" height="${h}"><span>${esc(captionsScreen[i])}${icon('ZoomIn')}</span></button>`).join('');
     const copyLabel='Скопировать ссылку на приложение';
-    const categoryTitles=app.categories.filter(c=>Object.hasOwn(categories,c)).map(c=>categories[c][0]);
+    const categoryTitles=app.categories.map(id=>app.categoryInfo?.find(info=>info.id===id)?.title ||
+      (Object.hasOwn(categories,id)?categories[id][0]:'')).filter(Boolean);
     detail.innerHTML=`<div class="detail-nav"><a class="back" href="${esc(to)}" id="detail-back">${icon('ArrowLeft')}${fromHome?'К подборке':'К каталогу'}</a>
         ${fromHome?' <a class="text-link" href="#catalog">Весь каталог '+icon('ArrowRight')+'</a>':''}</div>
       <article class="detail-grid${photos ? '' : ' no-previews'}">
@@ -274,6 +279,10 @@
   const initialPart=location.pathname.endsWith('/catalog.html')?'catalog':'home';
   const aliases=new Map([['intro-title','home'],['support-title','support'],['goals-title','goals'],
     ['catalog-results','catalog'],['catalog-apps','catalog'],['catalog-apps-heading','catalog'],['catalog-detail','catalog']]);
+  // Published Android builds use these exact entry links for their support card.
+  if(location.hash==='#top' && /^\/support-apps\/(?:index\.html)?$/.test(location.pathname)){
+    history.replaceState(history.state,'','#support');
+  }
   if('scrollRestoration' in history) history.scrollRestoration='manual';
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const mayMove=()=>!reduced.matches;

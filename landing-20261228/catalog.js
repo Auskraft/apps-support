@@ -84,10 +84,14 @@ const AuskraftCatalog = (() => {
     const badgeText = tags[0] || text(item.badgeText);
     const preview = Object.hasOwn(extras, slug) ? extras[slug] : {};
     const screens = (preview.screens || []).map(([file, ...rest]) => [new URL(file, root).href, ...rest]);
+    const categories = item.categories.filter(cat => typeof cat === 'string');
+    const categoryInfo = (Array.isArray(item.categoryInfo) ? item.categoryInfo : []).filter(info =>
+      typeof info?.id === 'string' && /^(?:health|work|muslim|pets|tools|games|category-[a-z0-9_-]+)$/.test(info.id)
+      && categories.includes(info.id) && text(info.title));
     const sameBuild = current && preview.file === decodeURIComponent(current.apk.split('/').pop());
     return {
       id:slug, slug, applicationId:packageName, title:text(item.name),
-      categories:item.categories.filter(cat => typeof cat === 'string'),
+      categories, categoryInfo,
       description:text(item.description), highlights:text(item.highlights), badgeText, tags,
       icon:approvedIcon ? new URL(icon, support).href : new URL('assets/auskraft.png', root).href,
       storeUrl:store, store, versions, history, links:actions(item,current,store), ...current,
